@@ -43,5 +43,6 @@ Na Cena 3, o yellowTrain chega e sai da plataforma sozinho, sem que o método em
 
 Nas Cenas 6 e 7, é a Estação quem aciona diretamente dado1.rolar() e dado2.rolar() dentro de um doTogether — os dados não dependem de nenhum passageiro para existir ou agir, eles só recebem o comando de rolar simultaneamente quando o blackPerson decide jogar.
 
+Link alice github:
 
 Vídeo: https://youtube.com/shorts/Yz9XQL41pH4?feature=share
